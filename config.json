@@ -1,0 +1,12 @@
+{
+  "auto_update_on_start": false,
+  "update_source": "github",
+  "github_repo": "TU_USUARIO/TU_REPOSITORIO",
+  "github_branch": "main",
+  "zip_url": "",
+  "serial_baudrate": 115200,
+  "panic_hotkey": "ctrl+alt+q",
+  "loop_sleep_seconds": 0.001,
+  "space_mode": "tap_on_press",
+  "manual_com_port": ""
+}
